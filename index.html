@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guildhall</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="top" class="top"></header>
+<main id="app" hidden>
+  <section class="left" aria-label="Guildhall">
+    <div class="hall"><canvas id="hall" aria-hidden="true"></canvas><div id="rooms"></div></div>
+    <div id="goal"></div>
+    <div id="trips"></div>
+  </section>
+  <section class="right">
+    <nav id="tabs" class="tabs" aria-label="Guild"></nav>
+    <div id="panel" class="panel"></div>
+  </section>
+</main>
+<div id="battle" hidden></div>
+<dialog id="dlg"></dialog>
+<div id="toasts" aria-live="polite"></div>
+<script src="js/data.js"></script>
+<script src="js/classes.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/guild.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/hall.js"></script>
+<script src="js/battleview.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
